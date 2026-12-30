@@ -1,6 +1,6 @@
 # Bot Baloncesto · Panel de resultados
 
-Tablero de los avisos de hándicap en vivo de las reglas **M1**, **M1 al revés**, **M2** y **Fuerza**.
+Tablero de los avisos en vivo de las reglas **Fuerza**, **Fuerza de puntos**, **M1 al revés**, **M1** y **M2**.
 
 **Ver el panel:** https://ingjhonzapata-sudo.github.io/baloncesto-dashboard/
 
