@@ -1,6 +1,6 @@
 # Bot Baloncesto · Panel de resultados
 
-Tablero de los avisos en vivo de las reglas **Fuerza**, **Fuerza de puntos**, **Puntos: menos de** y **M1 al revés**.
+Tablero de los avisos en vivo de las reglas **Fuerza**, **Fuerza de puntos** y **Puntos: menos de**.
 
 **Ver el panel:** https://ingjhonzapata-sudo.github.io/baloncesto-dashboard/
 
